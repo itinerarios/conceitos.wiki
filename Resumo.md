@@ -14,3 +14,8 @@ Os itinerários não são somente individuais: a plataforma prevê também a cri
 A construção de uma comunidade de aprendizagem com a plataforma Itinerários usualmente parte de uma seleção de percursos construídos por profissionais com propriedade nos temas tratados. E idealmente, a comunidade evolui para um ponto em que cada usuário torna-se também criador de itinerários para compartilhar com seus pares, a partir de sua própria vivência e dos aprendizados que reconhece em seu caminho.
 
 A sustentabilidade de Itinerários será composta por muitas fontes de receita. Organizações que atuam com comunidades de interesse (grupos de estudantes, comunidades locais, representação setorial) podem licenciar a plataforma para criar seus próprios ambientes de aprendizado distribuído. Cada instância de itinerários pode também estabelecer mecanismos de cobrança por acesso aos percursos de aprendizagem, ou então de assinatura recorrente dos serviços oferecidos.
+
+### Saiba mais
+
+- [Desenhando](desenhando)
+- [Manifesto](manifesto)
