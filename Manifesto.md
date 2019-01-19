@@ -37,3 +37,8 @@ Software livre para criação de comunidades de **Aprendizagem Social Distribuí
 - Usuárixs e Objetos Educacionais Compartilhados
 - Percursos e Itinerários
 - Grupos e Guias
+
+### Saiba mais
+
+- [Desenhando](desenhando)
+- [Resumo](resumo)
