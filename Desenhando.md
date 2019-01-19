@@ -6,3 +6,6 @@
 - 1 usuárix que trilha o itinerário compartilhado por outrx usuárix cria um **vínculo mútuo de validação**: x guia certifica que x usuárix percorreu a trilha; x itinerante certifica que o itinerário é relevante.
 - Ao longo do tempo, x usuárix coleciona **itinerários percorridos**, o que atesta (ou ao menos sugere) o aprendizado pelo qual passou. Sua participação nos grupos de percurso também atesta diversas habilidades difusa, além do domínio de conteúdo específico.
 
+![](https://raw.githubusercontent.com/itinerarios/conceitos/master/images/itinerarios-01.png)
+
+![](https://raw.githubusercontent.com/itinerarios/conceitos/master/images/itinerarios-02.png)
