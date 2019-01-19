@@ -9,3 +9,8 @@
 ![](https://raw.githubusercontent.com/itinerarios/conceitos/master/images/itinerarios-01.png)
 
 ![](https://raw.githubusercontent.com/itinerarios/conceitos/master/images/itinerarios-02.png)
+
+### Saiba mais
+
+- [Manifesto](manifesto)
+- [Resumo](resumo)
