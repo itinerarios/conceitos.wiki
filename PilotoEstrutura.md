@@ -1,4 +1,15 @@
-Desenhando um primeiro piloto do itinerários. O que precisamos:
+Desenhando um primeiro piloto do itinerários.
+
+Manter em mente, para as metáforas do sistema: aprender é caminhar (sozinhx, ou em par, ou em grupo).
+
+### Unidades estruturais
+
+- Perfil de usuário
+- Rastro - unidade de compartilhamento nos itinerários
+- Itinerário - conjunto de rastros selecionados por usuárixs de acordo com critério definido por elx. Pode ser um recorte temático, uma sugestão de caminho de aprendizado, ou um conjunto de referências inspiradoras. 
+- Grupos de jornada - conjunto de usuários que trilham um itinerário coletivo
+- 
+
 
 - Cadastro e autenticação de usuárixs (por enquanto pode ser somente email e senha, depois vemos de integrar com redes sociais etc).
 - Tela com a possibilidade de cada usuárix compartilhar "objetos educacionais", um a um. Pensar num nome melhor pra esses elementos. Se vamos estender a metáfora de itinerários e perambulação, os objetos são os rastros que as pessoas deixam pelo caminho. As pedras brancas de João e Maria. Os tesouros compartilhados com o próximo. Como se chama esse tipo de objeto? Precisamos no mínimo dos seguintes campos:
