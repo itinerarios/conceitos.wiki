@@ -1,6 +1,6 @@
 Desenhando um primeiro piloto do itinerários.
 
-Manter em mente, para as metáforas do sistema: aprender é caminhar (sozinhx, ou em par, ou em grupo).
+Manter em mente, para as [metáforas do sistema](Manifesto): aprender é caminhar (sozinhx, ou em par, ou em grupo).
 
 ### Unidades estruturais
 
