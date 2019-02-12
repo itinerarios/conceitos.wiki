@@ -28,4 +28,4 @@ Manter em mente, para as [metáforas do sistema](Manifesto): aprender é caminha
 
 - Estudar o que fazer quando uma mesma URL for compartilhada por mais de 1 usuárix. Apontar isso como deriva lateral, ou considerar como um só nodo? 
 - Acima estamos chamando de "rastro". Existe um nome melhor? "Objetos educacionais", individuais mas conectados. Se vamos estender a metáfora de itinerários e perambulação, os objetos são os rastros que as pessoas deixam pelo caminho. As pedras brancas de João e Maria. Os tesouros compartilhados com outrxs viajantes. Como se chama esse tipo de objeto? 
-- FF pergunta: será que dá pra construir isso tudo em cima do discourse?
+- FF pergunta: será que dá pra construir isso tudo em cima do discourse? (algumas referências de [sites educacionais](https://blog.discourse.org/2016/08/discourse-for-online-education-communities/) que usam discourse.
