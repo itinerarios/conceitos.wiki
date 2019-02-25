@@ -16,7 +16,7 @@ Aprendemos **trilhando caminhos**.
 
 Aprender é encontrar e compartilhar **objetos** pelo caminho.
 
-Tesouros. Pistas. Pegadas. **Rastros**.
+Tesouros. Pistas. Pegadas. Desafios. Conquistas. **Rastros**.
 
 Perceber **rastros** e reconhecer **percursos**.
 
