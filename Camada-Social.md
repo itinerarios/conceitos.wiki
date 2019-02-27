@@ -21,7 +21,11 @@ A primeira camada de Itinerários é um ambiente social altamente interconectado
 
 - Se um objeto é compartilhado por usuário 1 em um itinerário X e usuário 2 em itinerário Y: eles são exibidos juntos, listados como aparentados, ou nada disso? Podemos optar pela individualidade total - cada objeto compartilhado por usuário 1 em itinerário X é único, mesmo que seja exatamente o mesmo objeto (mesma URL ou arquivo) compartilhado no itinerário Y por qualquer usuário. Isso isola os itinerários, mas facilita a diferenciação entre Itinerários abertos ou fechados. Talvez possamos identificar as similaridades sem que elas apareçam na UI, e sugerir aproximação entre itinerários ou usuários.
 
+## Recursos para eventos
+
+Um contexto interessante para um projeto piloto que estamos construindo é oferecer funcionalidades específicas para eventos: registro de participação, tickets, convocatórias e avaliação, hospedagem de materiais de apresentação/slides/videos, relatos. Tudo como objetos de aprendizado? Decidir se isso funciona.
 
 ## Referências
 
 - [Discourse](https://discourse.org/), software livre para "conversas civilizadas". (mas não tem conversas com subthreads).
+
